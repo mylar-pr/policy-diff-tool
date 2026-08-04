@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f1117;
+  color: #e6e8ec;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px 100px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #9aa1ac;
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+.compare-form {
+  margin: 16px 0;
+}
+
+.doc-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .doc-inputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+.doc-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.doc-input-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #9aa1ac;
+  font-weight: 600;
+}
+
+.file-pick {
+  position: relative;
+  font-weight: 500;
+  color: #5b8def;
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+
+.file-pick input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2d36;
+  background: #171922;
+  color: #e6e8ec;
+  font-size: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: 2px solid #5b8def;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #5b8def;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+button:disabled {
+  background: #33384a;
+  cursor: not-allowed;
+}
+
+.error-banner {
+  background: #3a1e22;
+  border: 1px solid #7a3540;
+  color: #f0a3ac;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.stats-banner {
+  background: #16241c;
+  border: 1px solid #2d5940;
+  color: #a9dcbb;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+}
+
+.change-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.change-card {
+  border-radius: 10px;
+  border: 1px solid #262a36;
+  background: #171a22;
+  overflow: hidden;
+}
+
+.change-card.modified {
+  border-left: 3px solid #e0b64b;
+}
+
+.change-card.added {
+  border-left: 3px solid #4bc47d;
+}
+
+.change-card.removed {
+  border-left: 3px solid #e0605b;
+}
+
+.change-card.unchanged {
+  border-left: 3px solid #3a3f4d;
+  opacity: 0.7;
+}
+
+.change-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+
+.change-title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.toggle {
+  color: #7d8492;
+  font-size: 0.75rem;
+}
+
+.badge {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge.modified {
+  background: #3a3220;
+  color: #e0b64b;
+}
+
+.badge.added {
+  background: #1c3324;
+  color: #4bc47d;
+}
+
+.badge.removed {
+  background: #3a2220;
+  color: #e0605b;
+}
+
+.badge.unchanged {
+  background: #23262f;
+  color: #7d8492;
+}
+
+.badge.type {
+  background: #1c2130;
+  color: #5b8def;
+}
+
+.change-summary {
+  padding: 0 14px 12px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.summary-text {
+  margin: 0 0 6px;
+}
+
+.why-it-matters {
+  margin: 0;
+  color: #c7ccd6;
+}
+
+.change-body {
+  border-top: 1px solid #262a36;
+  padding: 10px 14px;
+  font-size: 0.8rem;
+}
+
+.change-body.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .change-body.two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.col-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #7d8492;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.change-body pre {
+  white-space: pre-wrap;
+  margin: 0;
+  color: #c7ccd6;
+  line-height: 1.4;
+}

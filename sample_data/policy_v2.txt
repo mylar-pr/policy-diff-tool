@@ -1,0 +1,93 @@
+SYNTHETIC EVIDENCE OF COVERAGE — Meridian Health Value PPO
+Plan: Meridian Health Value PPO (TEST DATA — not a real insurer)
+Policy Number: SYN-EOC-2201 (fictional)
+Effective Date: 01/01/2026
+
+SECTION 1: PLAN OVERVIEW
+
+1.1 This Evidence of Coverage describes the benefits available to members
+enrolled in the Meridian Health Value PPO plan. It is a synthetic document
+created for demonstration purposes only.
+
+1.2 Members should refer to this document, along with the Summary of
+Benefits, when determining coverage for specific services.
+
+SECTION 2: PRIOR AUTHORIZATION REQUIREMENTS
+
+2.1 The following services require prior authorization before the plan will
+cover them: inpatient hospital admissions, all specialty and biologic
+medications listed in Appendix A, outpatient surgery performed in a
+hospital setting, durable medical equipment purchases exceeding $500, and
+advanced imaging (MRI, CT, and PET scans) ordered in a non-emergency
+setting.
+
+2.2 Prior authorization requests are reviewed within 3 business days for
+standard requests and 24 hours for expedited/urgent requests.
+
+SECTION 3: MENTAL HEALTH AND SUBSTANCE USE DISORDER SERVICES
+
+3.1 Outpatient behavioral health visits, including individual and group
+therapy, are covered at 90% coinsurance after deductible, up to 30 visits
+per calendar year.
+
+3.2 Inpatient behavioral health admissions require prior authorization and
+are covered at 80% coinsurance after deductible.
+
+3.3 Substance use disorder treatment, including medication-assisted
+treatment (MAT), is covered under the same terms as the mental health
+services described above.
+
+SECTION 4: OUTPATIENT SURGERY COVERAGE
+
+4.1 Outpatient surgical procedures performed at an in-network ambulatory
+surgery center or hospital outpatient department are covered at 80% after
+the member meets their annual deductible.
+
+4.2 Pre-operative consultations and standard post-operative follow-up
+visits within 90 days of the procedure are covered at the same coinsurance
+rate as the surgery itself.
+
+SECTION 5: DURABLE MEDICAL EQUIPMENT (DME)
+
+5.1 Durable medical equipment (DME), including wheelchairs, hospital beds,
+oxygen equipment, and CPAP machines, is covered at 70% coinsurance after
+deductible.
+
+5.2 The plan caps total DME benefit reimbursement at $1,800 per member per
+calendar year. Amounts above this cap are the member's responsibility.
+
+5.3 Rental is preferred over purchase for equipment expected to be needed
+for fewer than 13 months.
+
+SECTION 6: EXCLUSIONS AND LIMITATIONS
+
+6.1 The following services are excluded from coverage under this plan:
+cosmetic procedures not related to reconstruction after injury or illness,
+experimental or investigational treatments not approved by the FDA,
+services rendered by out-of-network providers except in emergencies, and
+elective revision of prior bariatric surgery performed for cosmetic reasons.
+
+6.2 Acupuncture is covered up to 8 visits per calendar year when performed
+by a licensed, in-network provider for chronic pain management.
+
+SECTION 7: TELEHEALTH SERVICES
+
+7.1 Virtual visits with in-network providers for primary care, urgent care,
+and behavioral health are covered at 100% with no deductible or copay when
+conducted through the plan's approved telehealth platform.
+
+7.2 Telehealth visits count toward the same annual visit limits as their
+in-person equivalents (e.g. behavioral health telehealth visits count
+toward the limit described in Section 3.1).
+
+SECTION 8: APPEALS AND GRIEVANCES
+
+8.1 Members may appeal any adverse benefit determination, including denials
+of prior authorization requests, within 180 days of receiving notice of the
+determination.
+
+8.2 Standard appeals are resolved within 30 days. Expedited appeals for
+urgent medical situations are resolved within 72 hours.
+
+8.3 Members who exhaust the internal appeals process may request an
+external review by an independent review organization.
